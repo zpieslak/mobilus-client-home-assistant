@@ -1,4 +1,4 @@
-import datetime
+import datetime as dt
 import json
 from collections.abc import Generator
 from unittest.mock import Mock, patch
@@ -26,7 +26,7 @@ def test_coordinator_init(hass: HomeAssistant, mock_client: Mock, mock_refresh_i
 
     assert coordinator.client == mock_client
     assert coordinator.name == "mobilus_coordinator"
-    assert coordinator.update_interval == datetime.timedelta(seconds=mock_refresh_interval)
+    assert coordinator.update_interval == dt.timedelta(seconds=mock_refresh_interval)
 
 async def test_coordinator_async_update_data_no_devices(
         hass: HomeAssistant, mock_client: Mock, mock_refresh_interval: int) -> None:

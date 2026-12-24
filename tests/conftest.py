@@ -7,6 +7,15 @@ from pytest_homeassistant_custom_component.common import MockConfigEntry
 from custom_components.mobilus.const import DOMAIN
 
 
+@pytest.fixture(autouse=True, scope="session")
+def mock_bluetooth_adapters() -> None:
+    """Override the upstream Bluetooth fixture, unused by this local gateway integration.
+
+    The upstream fixture patches habluetooth.util.recover_adapter, which was
+    removed in habluetooth 10. Socket blocking remains enabled by the test plugin.
+    """
+
+
 @pytest.fixture
 def mock_client() -> Generator[Mock, None, None]:
     with patch("custom_components.mobilus.MobilusClientApp", autospec=True) as mock_client_class:
