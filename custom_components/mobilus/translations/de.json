@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Mit Mobilus COSMO GTW verbinden",
+        "description": "Gib den Host und die Zugangsdaten für Mobilus COSMO GTW ein.",
+        "data": {
+          "host": "IP-Adresse oder Hostname",
+          "username": "Benutzername",
+          "password": "Passwort",
+          "refresh_interval": "Intervall für Statusaktualisierungen (in Sekunden)"
+        }
+      },
+      "reconfigure": {
+        "title": "Mobilus COSMO GTW neu konfigurieren",
+        "description": "Gib den Host und die Zugangsdaten für Mobilus COSMO GTW ein.",
+        "data": {
+          "host": "IP-Adresse oder Hostname",
+          "username": "Benutzername",
+          "password": "Passwort",
+          "refresh_interval": "Intervall für Statusaktualisierungen (in Sekunden)"
+        }
+      }
+    },
+    "error": {
+      "entry_not_found": "Konfigurationseintrag nicht gefunden.",
+      "reconfigure_successful": "Die neue Konfiguration wurde gespeichert. Falls die Angaben falsch sind, gib die richtigen Daten erneut ein."
+    }
+  }
+}
